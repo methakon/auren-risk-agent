@@ -1,0 +1,14 @@
+
+🚀 Check out @AUREN_Risk! 🚀
+
+I just tested their Risk API to analyze a 100% AAPL portfolio. 
+The verdict? 50/100 (Medium Risk) 📉
+
+AUREN flagged:
+✅ Concentration risk (100% in one asset)
+✅ Sector exposure (100% in Big Tech)
+✅ Stress test: -20% hit in a Big Tech selloff!
+
+Building a more resilient portfolio with AUREN's real-time risk intelligence. 🛠️💹
+
+#AUREN #DeFi #RiskManagement #Solana #Base

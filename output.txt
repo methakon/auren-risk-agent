@@ -1,0 +1,23 @@
+Analyzing portfolio: {'AAPL': 100}
+========================================
+AUREN RISK REPORT - MEDIUM RISK
+Risk Score: 50/100
+========================================
+
+Reasons:
+- Largest holding is 100% (over 30%)
+- Behaves like only 1.0 assets
+- 100% sits in one sector
+
+Sector Exposure:
+- Big Tech: 100.0%
+
+Stress Scenarios:
+- Big Tech falls 20%: -20.00%
+- Chip selloff (semis fall 25%): +0.00%
+- NVDA falls 15%: +0.00%
+- Crypto crash 40%: +0.00%
+- Broad selloff: -15.00%
+
+========================================
+Analytics only, not investment advice.
